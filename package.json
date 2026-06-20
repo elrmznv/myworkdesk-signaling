@@ -1,0 +1,12 @@
+{
+  "name": "myworkdesk-signaling",
+  "version": "1.0.0",
+  "description": "Free WebRTC signaling relay for MyWorkDesk. Created by Eldar Ramazanov.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
